@@ -1,0 +1,9 @@
+{
+  "_说明": "复制本文件为 config.json 并填入你的 OpenAI 兼容端点信息；api_key 不要提交到任何公开仓库",
+  "base_url": "https://你的端点/v1",
+  "api_key": "sk-xxx",
+  "model": "qwen-flash 或任意支持 function calling 的模型名",
+  "temperature": 0.3,
+  "max_tool_steps": 6,
+  "request_timeout_sec": 60
+}

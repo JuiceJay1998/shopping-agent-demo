@@ -1,0 +1,17 @@
+# 密钥与端点配置（绝不入库）
+config.json
+llm.env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 运行产物
+runtime/
+*.sqlite3
+*.log
+
+# 本机/IDE
+.DS_Store
+.idea/
